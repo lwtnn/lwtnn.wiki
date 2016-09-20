@@ -18,3 +18,9 @@ Internally this script checks out `lwtnn`, compiles, and then sets up a virtual 
 To set up the virtual environment, run the following: 
 
     > source /home/dguest/public/venv/lwtnn/bin/activate
+
+this should set up a virtual environment with the right version of python and the libraries you need to run the `lwtnn` converters. To leave the virtual environment just run type `deactivate`.
+
+Once you've activated the virtual environment, you can run the tests in `lwtnn/tests`.
+
+To test an arbitrary network, see [[Testing Your NN]].
