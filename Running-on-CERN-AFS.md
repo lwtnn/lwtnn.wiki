@@ -23,3 +23,5 @@ this should set up a virtual environment with the right version of python and th
 
 Once you've activated the virtual environment, you can run the tests in `lwtnn/tests`.
 
+To test an arbitrary network, see [[Testing Your NN]].
+
