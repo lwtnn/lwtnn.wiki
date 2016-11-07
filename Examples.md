@@ -15,7 +15,7 @@ See `lwtnn-test-rnn.cxx` and `lwtnn-test-arbitrary-net.cxx`
 In RootCore
 -----------
 
- - [Boson tagging tool][boson] for W-tagging
+ - [Boson tagging tool][boson] for W-tagging. Note that the `boost` directory in this reporitory isn't needed any more. It was previously needed because RootCore didn't have the `property_tree` json parser in earlier versions, but this has since been added.
 
 [boson]: https://gitlab.cern.ch/omajersk/JetSubstructureTools/tree/master/NNTaggingTools
 [dl1]: https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/JetTagging/JetTagTools/trunk/src/DL1Tag.cxx
