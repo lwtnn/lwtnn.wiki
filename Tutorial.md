@@ -26,6 +26,15 @@ Install a local version of python3 in your home folder:
     export LD_LIBRARY_PATH=<path to python install>/lib
     pip3 install keras
   
+For both methods on lxplus create `~.theanorc` with
+
+    [global]
+    device = cpu
+    floatX = float32
+    force_device=True
+    [gcc]
+    cxxflags=-march=corei7
+
 ### Training
 ### Evaluation
 
