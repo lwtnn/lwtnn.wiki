@@ -6,7 +6,7 @@ It is split into two parts **External to LWTNN** and **LWTNN** with evaluation d
 ### Installing [Keras](https://keras.io/)
 #### In a normal scenario:
     sudo python setup.py install
-    sudo pip install keras
+    sudo pip install keras h5py
 
 By default this installs [Theano](http://deeplearning.net/software/theano/) as a backend. For the purpose of this tutorial, this is enough.
 #### In lxpus:
