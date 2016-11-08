@@ -9,7 +9,8 @@ It is split into two parts **External to LWTNN** and **LWTNN** with evaluation d
 
 By default this installs [Theano](http://deeplearning.net/software/theano/) as a backend. For the purpose of this tutorial, this is enough.
 
-
+If you are trying to do this on lxplus, things are a little more tricky. Instructions to do this can be found on the [ATLAS Machine Learning Forum](https://twiki.cern.ch/twiki/bin/view/AtlasComputing/MLSoftwareStandAloneSetup#Conda_Based_Setup)
+   
 ### Training
 ### Evaluation
 
