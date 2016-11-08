@@ -24,7 +24,7 @@ Install a local version of python3 in your home folder:
     export PATH=<path to python_install>/bin:$PATH
     export PYTHONPATH=<path to python_install>
     export LD_LIBRARY_PATH=<path to python install>/lib
-    pip3 install keras
+    pip3 install keras h5py
   
 For both methods on lxplus create `~.theanorc` with
 
