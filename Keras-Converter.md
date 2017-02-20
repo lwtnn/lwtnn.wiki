@@ -7,7 +7,7 @@ Note that recent versions of Keras support two ways of saving models: one that s
 
 ```python
 arch = model.to_json()
-# save model to a file somehow
+# save the arch string to a file somehow
 model.save_weights('weights.h5')
 ```
 
