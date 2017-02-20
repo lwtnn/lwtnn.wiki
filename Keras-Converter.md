@@ -1,0 +1,30 @@
+Inspecting Converter Input Files
+================================
+
+If you have any issues with the `keras2json.py` converter it's helpful to be able to inspect the Keras outputs.
+
+Note that recent versions of Keras support two ways of saving models: one that saves the full NN to HDF5 and one that saves the architecture to json and the weights to HDF5. We only support the later, so if you saved your network with `model.save(filepath)` you'll have to reload it and save it with
+
+```python
+arch = model.to_json()
+# save model to a file somehow
+model.save_weights('weights.h5')
+```
+
+Inspecting the json file(s)
+---------------------------
+
+Since json is human readable, but by default it will all be saved as one string. It's much easier to read if you run
+
+```bash
+python -m json.tool <arch_file>
+```
+
+which will print the file in a much more readable format. This is also useful to check that your `variables.json` file is valid json.
+
+Inspecting the HDF5 File
+------------------------
+
+HDF5 comes with a nice utility called `h5ls` which can dump the contents of a file. To make this even easier, we have [a tab-completion script][1] that you can source in your setup.
+
+[1]: https://gist.github.com/dguest/1453cf42a688525861610a9d3dcdf61d
