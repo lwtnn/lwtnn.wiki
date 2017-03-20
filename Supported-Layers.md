@@ -8,7 +8,7 @@ Supported Topologies
 
 Currently we support simple feed-forward networks, and recurrent layers followed by a feed-forward network as implemented in the Keras "sequential" API. 
 
-#### May be supported soon ####
+#### May be supported soon: ####
 
 Please let us know if these would be useful to you, it may prompt us to implement it sooner!
 
