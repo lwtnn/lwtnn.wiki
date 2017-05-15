@@ -1,15 +1,22 @@
-Inspecting Converter Input Files
-================================
-
-If you have any issues with the `keras2json.py` converter it's helpful to be able to inspect the Keras outputs.
+Saving Keras Models
+===================
 
 Note that recent versions of Keras support two ways of saving models: one that saves the full NN to HDF5 and one that saves the architecture to json and the weights to HDF5. We only support the later, so if you saved your network with `model.save(filepath)` you'll have to reload it and save it with
 
 ```python
+# get the architecture as a json string
 arch = model.to_json()
-# save the arch string to a file somehow
+# save the architecture string to a file somehow, the below will work
+with open('architecture.json', 'w') as arch_file:
+    arch_file.write(arch)
+# now save the weights as an HDF5 file
 model.save_weights('weights.h5')
 ```
+
+Inspecting Converter Input Files
+================================
+
+If you have any issues with the `keras2json.py` converter it's helpful to be able to inspect the Keras outputs.
 
 Inspecting the json file(s)
 ---------------------------
