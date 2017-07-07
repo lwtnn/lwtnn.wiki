@@ -34,4 +34,72 @@ Inspecting the HDF5 File
 
 HDF5 comes with a nice utility called `h5ls` which can dump the contents of a file. To make this even easier, we have [a tab-completion script][1] that you can source in your setup.
 
+lwtnn converter Input Variable File
+===================================
+lwtnn requires an input file specifying variables used in the training.
+Here are two basic examples: one for the sequential API and one for the model API.
+
+(What are `offset` and `scale` you will ask?
+if you're normalizing inputs with some `mean`
+   and `standard_deviation`, these are given by `offset = - mean` and
+   `scale = 1 / standard_deviation`.)
+
+Sequential model input variable file
+------------------------------------
+```
+{
+  "inputs": [
+{
+"name": "variable_0",
+"offset": 0,
+"scale": 1
+},
+{
+"name": "variable_1",
+"offset": 0,
+"scale": 1
+}
+    ],
+  "class_labels": ["BinaryClassificationOutputName"],
+  "keras_version": "1.2.1"
+}
+
+```
+Functional model input variable file
+------------------------------------
+```
+{
+  "input_sequences": [],
+  "inputs": [
+    {
+      "name": "node_0",
+      "variables": [
+        {
+          "name": "variable_0",
+          "offset": 0,
+          "scale": 1
+        },
+        {
+          "name": "variable_1",
+          "offset": 0,
+          "scale": 1
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "labels": [
+        "out_0",
+        "out_1",
+        "out_2",
+        "out_3"
+      ],
+      "name": "MyOutputName"
+    }
+  ]
+}
+```
+
+
 [1]: https://gist.github.com/dguest/1453cf42a688525861610a9d3dcdf61d
