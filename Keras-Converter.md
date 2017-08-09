@@ -44,27 +44,7 @@ if you're normalizing inputs with some `mean`
    and `standard_deviation`, these are given by `offset = - mean` and
    `scale = 1 / standard_deviation`.)
 
-Sequential model input variable file
-------------------------------------
-```
-{
-  "inputs": [
-{
-"name": "variable_0",
-"offset": 0,
-"scale": 1
-},
-{
-"name": "variable_1",
-"offset": 0,
-"scale": 1
-}
-    ],
-  "class_labels": ["BinaryClassificationOutputName"],
-  "keras_version": "1.2.1"
-}
 
-```
 Functional model input variable file
 ------------------------------------
 ```
@@ -99,6 +79,29 @@ Functional model input variable file
     }
   ]
 }
+```
+
+Sequential model input variable file
+------------------------------------
+
+```
+{
+  "inputs": [
+    {
+      "name": "variable_0",
+      "offset": 0,
+      "scale": 1
+    },
+    {
+      "name": "variable_1",
+      "offset": 0,
+      "scale": 1
+    }
+  ],
+  "class_labels": ["BinaryClassificationOutputName"],
+  "keras_version": "1.2.1"
+}
+
 ```
 
 
