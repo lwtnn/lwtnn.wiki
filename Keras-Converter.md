@@ -36,13 +36,30 @@ HDF5 comes with a nice utility called `h5ls` which can dump the contents of a fi
 
 lwtnn converter Input Variable File
 ===================================
-lwtnn requires an input file specifying variables used in the training.
-Here are two basic examples: one for the sequential API and one for the model API.
 
-(What are `offset` and `scale` you will ask?
-if you're normalizing inputs with some `mean`
-   and `standard_deviation`, these are given by `offset = - mean` and
-   `scale = 1 / standard_deviation`.)
+lwtnn requires an input file specifying variables used in the training.
+Here are two basic examples: one for the sequential API and one for the 
+functional API.
+
+Note that the functional converter will built your input file for you if you
+leave it off when calling the converter from the command line. The auto
+generated file should be fine, but you may want to go through and give
+the variables meaningful names (other than `variable_0` etc). There are also
+two additional parameters that are specified for each input variable:
+
+ - The `offset` values, i.e. the amount you shifted your inputs when training.
+   A common number to use is `offset = -mean`.
+
+ - The `scale` values, i.e. how much you scaled your inputs by. A common choice
+   is `scale = 1 / standard_deviation`.
+
+When lwtnn runs, it will apply the transformation 
+
+```
+f(x) = (x + offset) * scale
+```
+
+To each input variable.
 
 
 Functional model input variable file
