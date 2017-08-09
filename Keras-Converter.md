@@ -42,10 +42,12 @@ Here are two basic examples: one for the sequential API and one for the
 functional API.
 
 Note that the functional converter will built your input file for you if you
-leave it off when calling the converter from the command line. The auto
-generated file should be fine, but you may want to go through and give
-the variables meaningful names (other than `variable_0` etc). There are also
-two additional parameters that are specified for each input variable:
+leave it off when calling the converter from the command line. You may want 
+to go through and give the variables meaningful names (other than `variable_0`
+etc). 
+
+There are also two additional parameters that are specified for each input
+variable:
 
  - The `offset` values, i.e. the amount you shifted your inputs when training.
    A common number to use is `offset = -mean`.
@@ -59,11 +61,23 @@ When lwtnn runs, it will apply the transformation
 f(x) = (x + offset) * scale
 ```
 
-To each input variable.
+To each input variable, before feeding the variable to the network.
 
 
 Functional model input variable file
 ------------------------------------
+
+Note that we recommend using the functional API for everything. We like
+it so much that we built a script that generates the input file for you.
+
+You can generate a template file by calling
+
+```bash
+kerasfunc2json.py architecture.json weights.h5 > variables.json
+```
+
+This gives you something like this:
+
 ```
 {
   "input_sequences": [],
@@ -100,6 +114,12 @@ Functional model input variable file
 
 Sequential model input variable file
 ------------------------------------
+
+Note that we don't recommend using the sequential models in Keras,
+since in general they are less flexible than the functional model.
+
+If you are using sequential models, you can use this as a template 
+for your `variables.json` file:
 
 ```
 {
