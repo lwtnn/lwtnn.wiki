@@ -135,8 +135,7 @@ for your `variables.json` file:
       "scale": 1
     }
   ],
-  "class_labels": ["BinaryClassificationOutputName"],
-  "keras_version": "1.2.1"
+  "class_labels": ["BinaryClassificationOutputName"]
 }
 
 ```
