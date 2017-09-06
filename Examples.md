@@ -1,4 +1,8 @@
-Within Athena
+Within Athena ≥ 21.2.4
+-------------
+To come...
+
+Within Athena < 21.2.4
 -------------
 
 Unfortunately this code is obfuscated by the fact that we need to run multiple versions and handle lots of variables, but two examples of Athena code exist:
@@ -17,7 +21,10 @@ In RootCore
 
  - [Boson tagging tool][boson] for W-tagging. Note that the `boost` directory in this repository isn't needed any more. It was previously needed because RootCore didn't have the `property_tree` json parser in earlier versions, but this has since been added.
 
+  - [ttgamma][ttgamma] at 13 TeV. This makes use of AnalysisTop and the sequential keras models. There are 3 NN's being created in the EventSaver.
+
 [boson]: https://gitlab.cern.ch/omajersk/JetSubstructureTools/tree/master/NNTaggingTools
+[ttgamma]: https://gitlab.cern.ch/atlas-TtGammaRun2/AnalysisTop/blob/master/TtGamma/Root/TtGammaEventSaver.cxx#L56
 [dl1]: https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/JetTagging/JetTagTools/trunk/src/DL1Tag.cxx
 [rnn]: https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/JetTagging/JetTagTools/trunk/src/RNNIPTag.cxx
 
