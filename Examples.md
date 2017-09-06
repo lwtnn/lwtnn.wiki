@@ -1,4 +1,4 @@
-Within Athena `≥ 21.2.4`
+Within Athena and AnalysisBase `≥ 21.2.4`
 -------------
 `lwtnn` has now been included in releases `≥ 21.2.4` which include `Athena` as well as `AnalysisBase` type releases (i.e. `AnalysisTop`).
 
