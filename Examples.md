@@ -1,8 +1,9 @@
-Within Athena ≥ 21.2.4
+Within Athena `≥ 21.2.4`
 -------------
-To come...
+`lwtnn` has now been included in releases `≥ 21.2.4` which include Athena as well as AnalysisBase type releases (i.e. AnalysisTop).
 
-Within Athena < 21.2.4
+
+Within Athena `< 21.2.4`
 -------------
 
 Unfortunately this code is obfuscated by the fact that we need to run multiple versions and handle lots of variables, but two examples of Athena code exist:
