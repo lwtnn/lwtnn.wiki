@@ -1,7 +1,53 @@
 Within Athena `≥ 21.2.4`
 -------------
-`lwtnn` has now been included in releases `≥ 21.2.4` which include Athena as well as AnalysisBase type releases (i.e. AnalysisTop).
+`lwtnn` has now been included in releases `≥ 21.2.4` which include `Athena` as well as `AnalysisBase` type releases (i.e. `AnalysisTop`).
 
+<details> 
+<summary>AnalysisBaseExternals example</summary>
+
+This shows a very basic, self contained example on using `lwtnn` in `AnalysisBaseExternal` type releases. Packages like `AnalysisTop` get built on top of this, and so extrapolating from this example to those should be straight forward.
+
+First setup the required relase:
+
+```
+mkdir lwtnn_test ; cd lwtnn_test
+asetup AnalysisBaseExternals,21.2.4,here
+```
+
+Overwrite the `CMakeLists.txt` so that it looks like this:
+
+```cmake
+cmake_minimum_required( VERSION 3.2 )
+# Your project name
+project( LwtnnTest )
+# Tell cmake you want to find AnalysisBase external packages
+find_package( AnalysisBaseExternals REQUIRED )
+# NB: You can now use the find_package for lwtnn
+find_package( lwtnn REQUIRED )
+
+# Define some code that uses lwtnn
+add_executable( testExec testExec.cxx )
+# Find headers of and link libraries of lwtnn
+target_include_directories( testExec PRIVATE ${LWTNN_INCLUDE_DIRS} )
+target_link_libraries( testExec ${LWTNN_LIBRARIES} )
+```
+
+Now download `testExec.cxx` and `test_NN.json` and place them in `./lwtnn_test`. Then,
+
+```
+mkdir build; cd build
+cmake ../
+make
+./testExec
+```
+
+should output
+
+```
+NN output = 0.524292
+```
+
+</details>
 
 Within Athena `< 21.2.4`
 -------------
