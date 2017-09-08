@@ -5,9 +5,11 @@ Within Athena and AnalysisBase `≥ 21.2.4`
 <details> 
 <summary>AnalysisBaseExternals example</summary>
 
-These are self contained examples using `lwtnn` in `AnalysisBaseExternal` type releases. Packages like `AnalysisTop` get built on top of this, and so extrapolating from these examples to those should be straight forward.
+These are self contained examples using `lwtnn` in `AnalysisBaseExternal` type releases. Packages like `AnalysisTop` get built on top of this, and so extrapolating from these examples should be straight forward.
 
-Go to the [sequential model example](https://github.com/lwtnn/lwtnn-examples/tree/master/Sequential/AnalysisBase)
+Go to the [Keras sequential model example](https://github.com/lwtnn/lwtnn-examples/tree/master/Sequential/AnalysisBase)
+
+Go to the [Keras functional model example](https://github.com/lwtnn/lwtnn-examples/tree/master/Functional/AnalysisBase)
 
 </details>
 
